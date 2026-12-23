@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="foto.css">
-<style>.play { align-self: flex-start; margin-top: 8px; }</style>
+<style>.play { align-self: flex-start; margin-top: 8px; } @media (min-width: 701px) { .skills { grid-template-columns: repeat(2, 1fr); } } @media (max-width: 480px) { .typed .word::before { content: "\A"; white-space: pre; } }</style>
 </head>
 <body>
 <div class="bg-fx" aria-hidden="true"><div class="grid"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
@@ -31,8 +31,8 @@
     <div>
       <div class="me"><div class="photo" role="img" aria-label="Foto von Eren Cetinbas"><i></i></div><span class="hello"><span class="pulse"></span>Offen für Werkstudentenstellen</span></div>
       <h1>Hi, ich bin <span class="grad-text">Eren</span></h1>
-      <p class="typed" aria-label="Web-Entwicklung, App-Entwicklung">Ich mache <span class="word" id="typed-word">Web-Entwicklung</span><span class="caret" aria-hidden="true"></span></p>
-      <p class="intro">Medieninformatik-Student an der Hochschule Düsseldorf im 7. Semester. Ich entwickle Web-Apps und mobile Anwendungen im Team und produziere auch Videos.</p>
+      <p class="typed" aria-label="Ich mache Web-Entwicklung, App-Entwicklung, KI-gestützte Entwicklung, Datenbanken mit SQL, IT-Security, UI-Design, Teamarbeit mit Git und Projektplanung">Ich mache <span class="word" id="typed-word">Web-Entwicklung</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="intro">Medieninformatik-Student an der Hochschule Düsseldorf im 7. Semester. Ich entwickle im Team Web-Apps und mobile Anwendungen, strukturiere Datenbanken mit SQL und beschäftige mich mit IT-Security. Aus dem Studium bringe ich Java, Python, JavaScript und PHP mit, dazu Teamarbeit mit Git und Projektplanung. KI-Tools nutze ich täglich beim Programmieren, und im Praktikum habe ich Einblicke in den IT-Support bekommen.</p>
       <div class="cta">
         <a class="btn btn-primary" href="#projekte">Projekte ansehen →</a>
         <a class="btn btn-ghost" href="#kontakt">Kontakt aufnehmen</a>
@@ -135,13 +135,17 @@
         <h4>Softwareentwicklung</h4>
         <div class="chips"><span>Java</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>PHP</span><span>Laravel</span><span>Python</span><span>Flutter (Dart)</span></div>
       </div>
+      <div class="sk" style="--accent: var(--green)">
+        <h4>Datenbanken &amp; IT-Security</h4>
+        <div class="chips"><span>SQL</span><span>PL/SQL</span><span>Datenbanksysteme</span><span>Datenmodellierung</span><span>IT-Sicherheit</span><span>Security Engineering (aktuell)</span></div>
+      </div>
       <div class="sk" style="--accent: var(--violet)">
-        <h4>Web &amp; Daten</h4>
-        <div class="chips"><span>HTML</span><span>CSS</span><span>JSON</span><span>REST-APIs</span><span>SQL &amp; PL/SQL</span><span>Datenmodellierung</span></div>
+        <h4>Web</h4>
+        <div class="chips"><span>HTML</span><span>CSS</span><span>JSON</span><span>REST-APIs</span></div>
       </div>
       <div class="sk" style="--accent: var(--pink)">
-        <h4>Tools</h4>
-        <div class="chips"><span>Git</span><span>Excel</span><span>Word</span><span>PowerPoint</span><span>Canva</span><span>KI-Tools (Claude)</span><span>DaVinci Resolve</span><span>Pixel-Art</span></div>
+        <h4>Tools &amp; Arbeitsweise</h4>
+        <div class="chips"><span>Git</span><span>Teamarbeit</span><span>Projektplanung</span><span>Excel</span><span>Word</span><span>PowerPoint</span><span>Canva</span><span>KI-Tools (Claude)</span><span>DaVinci Resolve</span><span>Pixel-Art</span></div>
       </div>
     </div>
   </section>
@@ -176,7 +180,7 @@
 
 <script>
 (function () {
-  var words = ["Web-Entwicklung", "App-Entwicklung", "UI-Design"];
+  var words = ["Web-Entwicklung", "App-Entwicklung", "KI-gestützte Entwicklung", "Datenbanken mit SQL", "IT-Security", "UI-Design", "Teamarbeit mit Git", "Projektplanung"];
   var el = document.getElementById("typed-word");
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!el || reduce) return;
