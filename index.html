@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="foto.css">
 </head>
 <body>
 <div class="bg-fx" aria-hidden="true"><div class="grid"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
@@ -27,8 +28,8 @@
 <div class="wrap">
   <header class="hero" id="top">
     <div>
-      <span class="hello"><span class="pulse"></span>Offen für Werkstudentenstellen</span>
-      <h1>Hi, ich bin <span class="grad-text">Eren</span> <span class="wave" aria-hidden="true">👋</span></h1>
+      <div class="me"><div class="photo" role="img" aria-label="Foto von Eren Cetinbas"><i></i></div><span class="hello"><span class="pulse"></span>Offen für Werkstudentenstellen</span></div>
+      <h1>Hi, ich bin <span class="grad-text">Eren</span></h1>
       <p class="typed" aria-label="Web-Entwicklung, App-Entwicklung">Ich mache <span class="word" id="typed-word">Web-Entwicklung</span><span class="caret" aria-hidden="true"></span></p>
       <p class="intro">Medieninformatik-Student an der Hochschule Düsseldorf im 7. Semester. Ich entwickle Web-Apps und mobile Anwendungen im Team und produziere auch Videos.</p>
       <div class="cta">
@@ -217,5 +218,6 @@ document.querySelectorAll(".copy").forEach(function (btn) {
 });
 </script>
 <script src="animationen.js"></script>
+<script src="hintergrund.js"></script>
 </body>
 </html>
