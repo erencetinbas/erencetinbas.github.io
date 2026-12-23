@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="foto.css">
-<style>.play { align-self: flex-start; margin-top: 8px; } @media (min-width: 701px) { .skills { grid-template-columns: repeat(2, 1fr); } } @media (max-width: 480px) { .typed .word::before { content: "\A"; white-space: pre; } } .code-bar { display: flex; justify-content: space-between; padding: 9px 20px; border-top: 1px solid var(--line); font-family: var(--font-mono); font-size: .74rem; color: var(--muted); background: rgba(6,8,18,.35); } .code-bar i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--green); margin-right: 8px; } @media (max-width: 480px) { pre.code { font-size: .78rem; padding-left: 14px; padding-right: 10px; } pre.code .l::before { margin-right: 12px; } }</style>
+<style>.play { align-self: flex-start; margin-top: 8px; } @media (min-width: 701px) { .skills { grid-template-columns: repeat(2, 1fr); } } @media (max-width: 480px) { .typed .word::before { content: "\A"; white-space: pre; } } .code-bar { display: flex; justify-content: space-between; padding: 9px 20px; border-top: 1px solid var(--line); font-family: var(--font-mono); font-size: .74rem; color: var(--muted); background: rgba(6,8,18,.35); } .code-bar i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--green); margin-right: 8px; } @media (max-width: 480px) { pre.code { font-size: .78rem; padding-left: 14px; padding-right: 10px; } pre.code .l::before { margin-right: 12px; } } .nav ul { margin-left: auto; } .lang { display: flex; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; font: 600 .78rem var(--font-mono); } .lang a { padding: 5px 10px; border-radius: 999px; color: var(--muted); text-decoration: none; } .lang a:hover { color: var(--text); } .lang a[aria-current] { background: var(--card-hi); color: var(--text); } @media (max-width: 560px) { .nav ul { order: 3; width: 100%; margin-left: 0; } .nav-in { gap: 10px 16px; } }</style>
 </head>
 <body>
 <div class="bg-fx" aria-hidden="true"><div class="grid"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
@@ -35,6 +35,7 @@
       <li><a href="#skills">Skills</a></li>
       <li><a href="#kontakt">Kontakt</a></li>
     </ul>
+    <div class="lang" role="group" aria-label="Sprache"><a href="./" lang="de" title="Deutsch">DE</a><a href="?en" lang="en" title="English">EN</a></div>
   </div>
 </nav>
 
@@ -192,9 +193,11 @@
   </footer>
 </div>
 
+<script src="sprache.js"></script>
 <script>
+var T = window.T || function (s) { return s; };
 (function () {
-  var words = ["Web-Entwicklung", "App-Entwicklung", "KI-gestützte Entwicklung", "Datenbanken mit SQL", "IT-Security", "UI-Design", "Teamarbeit mit Git", "Projektplanung"];
+  var words = window.WORTE || ["Web-Entwicklung", "App-Entwicklung", "KI-gestützte Entwicklung", "Datenbanken mit SQL", "IT-Security", "UI-Design", "Teamarbeit mit Git", "Projektplanung"];
   var el = document.getElementById("typed-word");
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!el || reduce) return;
@@ -222,11 +225,11 @@ document.querySelectorAll(".copy").forEach(function (btn) {
     function selectText() {
       var r = document.createRange(); r.selectNodeContents(el);
       var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
-      btn.textContent = "Markiert";
+      btn.textContent = T("Markiert");
     }
-    try { navigator.clipboard.writeText(text).then(function () { btn.textContent = "Kopiert ✓"; }, selectText); }
+    try { navigator.clipboard.writeText(text).then(function () { btn.textContent = T("Kopiert ✓"); }, selectText); }
     catch (e) { selectText(); }
-    setTimeout(function () { btn.textContent = "Kopieren"; }, 2000);
+    setTimeout(function () { btn.textContent = T("Kopieren"); }, 2000);
   });
 });
 </script>
