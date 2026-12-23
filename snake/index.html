@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Snake – Eren Cetinbas</title>
+    <meta name="description" content="Super Snake: 2D-Browserspiel, Hochschulprojekt im Team an der Hochschule Düsseldorf.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="web.css">
+    <script src="spiel.js" defer></script>
+    <link rel="preload" as="image" href="images/logo6a.png">
+    <link rel="preload" as="image" href="images/logo7a.png">
+    <link rel="preload" as="image" href="images/logo8a.png">
+    <link rel="preload" as="image" href="images/logo1a.png">
+    <link rel="preload" as="image" href="images/logo2a.png">
+    <link rel="preload" as="image" href="images/logo3.png">
+    <link rel="preload" as="image" href="images/logo3a.png">
+    <link rel="preload" as="image" href="images/logo4a.png">
+</head>
+
+<body>
+    <a class="home" href="../index.html#snake">&larr; Portfolio</a>
+    <div class="logo"></div>
+    <div class="logo2"></div>
+    <div id="menu-container">
+        <div class="menu-button" id="startButton">Start</div>
+        <div class="menu-button" id="optionsButton">Options</div>
+        <div class="menu-button" id="creditsButton">Credits</div>
+        <audio id="backgroundMusic"></audio>
+    </div>
+
+    <div id="options-container" style="display: none;">
+        <h2 style="color: white;">OPTIONS</h2>
+        <div class="slider">
+            <label for="volumeSlider">Volume</label>
+            <input type="range" class="level" id="volumeSlider" min="0" max="100" step="1" value="25">
+            <span id="volumeLabel">25%</span>
+        </div>
+        <button id="muteButton" class="menu-button">Sound: Mute</button>
+        <button id="backButton" class="menu-button">Back</button>
+    </div>
+
+    <div id="credits-container" style="display: none;">
+        <h2 style="color: white;">CREDITS</h2>
+        <a>This game was proudly developed by Olaf Bober, Eren Cetinbas, Paul Scheelen, Katrin Schöne, Shingo Tsudome, and Martin Wyganowski.
+
+            It is a project created as part of our studies at Hochschule Düsseldorf.
+        </a>
+        <button id="backButtonCredits" class="menu-button">Back</button>
+    </div>
+    
+    <div id="mushroomStatus" style="color: white; font-size: 20px; margin-right: 20px; display: none;">
+        Mushroom active: <span id="mushroomTimer">0</span>s
+    </div>
+    
+    <div id="snakeHealth" style="display: none;"></div>
+    <!--Lives container zum darstellen der Leben-->
+    <div id="livesContainer" style="display: none;">
+        <!-- positionierung der Leben wird noch nachträglich angepasst-->
+        <!-- Leben werden hier dynamisch eingefügt -->
+    </div>
+    <!--Portal Potions container zum darstellen der Potions-->
+    <div id="portalPotionsContainer" style="display: none;">
+        <!-- Potions werden hier dynamisch eingefügt -->
+    </div>
+    <!-- Das Spielfeld-Canvas wird versteckt, bis das Spiel gestartet wird -->
+    <canvas id="gameCanvas" width="600" height="600"></canvas>
+    <div id="rain" width="600" height="600" style="display: none"></div>
+    <div id="score">Score: 0</div>
+    <button id="backToMenuButton" class="menu-button" style="display: none;">Back</button>
+
+    <audio id = "eatingSound" src = "music/eatingSound.mp3"></audio>
+    <audio id = "collisionSound" src ="music/collisionSound.mp3"></audio>
+    <div id="pad" aria-label="Steuerung">
+        <button data-key="38" aria-label="hoch">&#9650;</button>
+        <button data-key="37" aria-label="links">&#9664;</button>
+        <button data-key="40" aria-label="runter">&#9660;</button>
+        <button data-key="39" aria-label="rechts">&#9654;</button>
+    </div>
+    <p id="hint">Steuern mit den Pfeiltasten</p>
+    <script src="web.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+/* Layout der Web-Version, ergaenzt style.css */
+:root { --s: min(94vw, calc(100svh - 190px)); --l: calc(50% - var(--s) / 2); }
+body { height: 100svh; overflow: hidden; font-family: "Press Start 2P", monospace; }
+.home { position: fixed; top: 14px; left: 16px; z-index: 5; color: #f0e6ff; font-size: 11px; text-decoration: none; }
+.home:hover { color: #F666FF; }
+#menu-container { position: absolute; top: 58svh; margin: 0; }
+.menu-button { position: static; margin: 0 0 26px; font-size: 24px; }
+.logo, .logo2 { top: 32svh; width: 90vw; }
+.logo-small, .logo2-small { top: 62px; width: 260px; height: 104px; }
+#gameCanvas, #gameCanvas.bugActive { top: 150px; left: var(--l); width: var(--s); height: var(--s); box-sizing: border-box; border-width: 4px; touch-action: none; image-rendering: pixelated; }
+#gameCanvas.mushroom-active { border-width: 4px !important; }
+#score, #snakeHealth, #livesContainer, #portalPotionsContainer { position: absolute; margin: 0; top: 124px; font-size: 12px; line-height: 16px; color: #fff; text-shadow: 0 2px 0 #000; }
+#snakeHealth { left: calc(var(--l) + 2px); }
+#score { left: auto; right: calc(var(--l) + 2px); }
+#livesContainer { left: calc(var(--l) + 2px); top: 92px; }
+#portalPotionsContainer { left: auto; right: calc(var(--l) + 2px); top: 92px; }
+#livesContainer img, #portalPotionsContainer img { width: 24px; height: 24px; object-fit: contain; image-rendering: pixelated; }
+#mushroomStatus { position: absolute; top: 160px; z-index: 3; margin: 0 !important; font-size: 11px !important; text-shadow: 0 2px 0 #000; }
+#backToMenuButton { position: fixed; top: 14px; right: 16px; bottom: auto; margin: 0; font-size: 11px; z-index: 5; animation: none; }
+#options-container { top: 72svh; width: min(90vw, 560px); gap: 14px; }
+#options-container h2, #credits-container h2 { font-size: 22px; }
+#credits-container { position: absolute; top: 54svh; width: min(88vw, 640px); text-align: center; color: #f0e6ff; font-size: 12px; line-height: 2.1; }
+#credits-container .menu-button { width: 100%; margin-top: 24px; }
+#hint, #pad { display: none; position: fixed; }
+.playing #hint { display: block; bottom: 8px; margin: 0; font-size: 9px; color: #f0e6ff; opacity: .8; }
+#pad button { font-size: 20px; color: #f0e6ff; background: rgba(50, 0, 50, .75); border: 2px solid #f0e6ff; border-radius: 12px; touch-action: none; user-select: none; }
+#pad button:active { background: #F666FF; }
+@media (pointer: coarse) {
+  :root { --s: min(94vw, calc(100svh - 330px)); }
+  .playing #hint { display: none; }
+  .playing #pad { display: grid; bottom: 16px; grid-template-columns: repeat(3, 68px); grid-auto-rows: 58px; gap: 8px; }
+  #pad button:first-child { grid-column: 2; }
+  #pad button:nth-child(2) { grid-column: 1; }
+}
+/* Ruhigeres Bild: Logo im Spiel fest, kein Zittern bei Punktestand und Menue */
+.logo-small { animation: none; background-image: url("images/logo8a.png"); }
+.logo2-small { display: none; }
+#score, .menu-button, #options-container h2, .slider label, .slider span { animation: none !important; }
+/* Kaefer-Effekt: gruen leuchtender Rahmen, das Spielfeld bleibt still */
+#gameCanvas.bugActive { animation: none !important; transform: none; border-color: #7CFF6B; box-shadow: 0 0 28px 4px rgba(124, 255, 107, .55); }
