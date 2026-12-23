@@ -10,10 +10,9 @@
     "Projekte": "Projects",
     "Kontakt": "Contact",
     "Offen für Werkstudentenstellen": "Open to working student roles",
-    "Hi, ich bin": "Hi, I'm",
-    "Ich mache": "I do",
-    "Web-Entwicklung": "web development",
-    "Medieninformatik-Student an der Hochschule Düsseldorf im 7. Semester. Ich entwickle im Team Web-Apps und mobile Anwendungen, strukturiere Datenbanken mit SQL und beschäftige mich mit IT-Security. Aus dem Studium bringe ich Java, Python, JavaScript und PHP mit, dazu Teamarbeit mit Git und Projektplanung. KI-Tools nutze ich täglich beim Programmieren, und im Praktikum habe ich Einblicke in den IT-Support bekommen.": "Media informatics student in my 7th semester at Hochschule Düsseldorf (HSD), a university of applied sciences. I build web and mobile apps in teams, structure databases with SQL and study IT security. My degree has given me Java, Python, JavaScript and PHP, along with teamwork using Git and project planning. I use AI tools every day when I code, and an internship gave me a first look at IT support.",
+    "Medieninformatik-Student": "Media Informatics Student",
+    "Web-Entwicklung": "Web development",
+    "Ich studiere im 7. Semester an der Hochschule Düsseldorf. Im Team entwickle ich Web-Apps und mobile Anwendungen, außerdem strukturiere ich Datenbanken mit SQL und beschäftige mich mit IT-Security. Aus dem Studium bringe ich Java, Python, JavaScript und PHP mit, dazu Teamarbeit mit Git und Projektplanung. KI-Tools nutze ich täglich beim Programmieren, und im Praktikum habe ich Einblicke in den IT-Support bekommen.": "I'm in my 7th semester at Hochschule Düsseldorf (HSD), a university of applied sciences. I build web and mobile apps in teams, structure databases with SQL and study IT security. My degree has given me Java, Python, JavaScript and PHP, along with teamwork using Git and project planning. I use AI tools every day when I code, and an internship gave me a first look at IT support.",
     "Projekte ansehen →": "View projects →",
     "Kontakt aufnehmen": "Get in touch",
     "Werkstudent: ab sofort": "Working student: available now",
@@ -99,14 +98,14 @@
     "Foto von Eren Cetinbas": "Photo of Eren Cetinbas",
     "Sprache": "Language",
     "Steckbrief als Code": "Profile written as code",
-    "Ich mache Web-Entwicklung, App-Entwicklung, KI-gestützte Entwicklung, Datenbanken mit SQL, IT-Security, UI-Design, Teamarbeit mit Git und Projektplanung": "I do web development, app development, AI-assisted coding, SQL databases, IT security, UI design, teamwork with Git and project planning",
+    "Web-Entwicklung, App-Entwicklung, KI-gestützte Entwicklung, Datenbanken mit SQL, IT-Security, UI-Design, Teamarbeit mit Git und Projektplanung": "Web development, app development, AI-assisted coding, SQL databases, IT security, UI design, teamwork with Git and project planning",
     "CampusNow: Raumpläne-Seite mit Campusplan der HSD, farbigen Gebäuden und Legende": "CampusNow: floor plan page with the HSD campus map, coloured buildings and a legend",
     "Startseite der MyHSD-App auf dem Handy mit Kacheln für myHSD Dash, Mensa, Prüfungen und Campusplan": "MyHSD app home screen on a phone with tiles for myHSD Dash, canteen, exams and campus map",
     "Schnitt des Films zum Tag der offenen Tür in DaVinci Resolve mit Intro, Interview-Clips und Audiospuren": "Editing the open day film in DaVinci Resolve with intro, interview clips and audio tracks",
     "Super Snake: Logo mit Kobra sowie die Pixel-Sprites Apfel und Bug": "Super Snake: cobra logo with the apple and bug pixel sprites"
   };
   window.T = function (s) { return t[s] || s; };
-  window.WORTE = ["web development", "app development", "AI-assisted coding", "SQL databases", "IT security", "UI design", "teamwork with Git", "project planning"];
+  window.WORTE = ["Web development", "App development", "AI-assisted coding", "SQL databases", "IT security", "UI design", "Teamwork with Git", "Project planning"];
 
   document.documentElement.lang = "en";
   var d = document.querySelector('meta[name="description"]');
